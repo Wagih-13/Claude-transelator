@@ -1,6 +1,6 @@
 # Claude Translator - Bidirectional Text Formatter
 
-A modern, production-ready Next.js web application that solves bidirectional (Bidi) text rendering issues for AI-generated content mixing Arabic and English.
+A Next.js web app that fixes bidirectional text rendering when mixing Arabic and English. Uses intelligent regex detection to isolate LTR content within RTL text, ensuring readable output for AI-generated bilingual content. Features real-time preview, markdown support, dark mode, and clipboard controls. Built with Next.js 16, React 19, and Tailwind CSS 4.
 
 ## 🎯 What This Does
 
